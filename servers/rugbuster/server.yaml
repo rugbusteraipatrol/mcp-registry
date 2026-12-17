@@ -1,0 +1,17 @@
+name: rugbuster
+type: remote
+meta:
+  category: security
+  tags:
+    - security
+    - crypto
+    - solana
+    - finance
+    - remote
+about:
+  title: RugBuster
+  description: Check a Solana token (mint address) for rug-pull signs before buying - creator exits, launch snipers and the creator's earlier tokens. Free, read-only, no sign-in.
+  icon: https://rugbuster.io/assets/apple-touch-icon.png
+remote:
+  transport_type: streamable-http
+  url: https://mcp.rugbuster.io/mcp
